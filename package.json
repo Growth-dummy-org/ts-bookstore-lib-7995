@@ -1,0 +1,14 @@
+{
+  "name": "ts-bookstore-lib-7995",
+  "version": "0.1.2",
+  "description": "TypeScript bookstore utility library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}
